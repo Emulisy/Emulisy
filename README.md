@@ -30,7 +30,7 @@
 <p align="center">
   <strong>Contact:</strong>
   <a href="mailto:ianzhang2088979637@gmail.com">
-    ianzhang2088979637@gmail.com
+    ian.yuel.zhang@gmail.com
   </a>
   &nbsp;|&nbsp;
   <strong>Ask me anything:</strong>
